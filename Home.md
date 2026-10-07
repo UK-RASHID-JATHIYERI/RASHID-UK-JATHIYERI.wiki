@@ -6,4 +6,7 @@
 സാഹിത്യ രംഗം: പ്രവാസ ജീവിതാനുഭവങ്ങളും സാമൂഹിക വിഷയങ്ങളും പ്രമേയമാക്കി അദ്ദേഹം രചിച്ച ആദ്യ പുസ്തകം "പ്രവാസത്തിന്റെ ഹൃദയമൊഴികൾ" കൈരളി ബുക്സ് പ്രസാധനം ചെയ്യാൻ ഒരുങ്ങുന്നു
 
 [Face book](https://www.facebook.com/share/1EnPWhJAnf/?mibextid=wwXIfr)
+
+
+
 [Instagram](https://www.instagram.com/rashidukfuj?stkn=a24zdWo0bjMxbWMz&utm_source=qr)
